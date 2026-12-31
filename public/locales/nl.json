@@ -833,6 +833,8 @@
 	"auth.loginFailed": "Inloggen mislukt",
 	"auth.loginTimeout": "Inloggen is verlopen. Probeer het opnieuw.",
 	"auth.loginUnreachable": "De inlogservice is niet bereikbaar. Probeer het opnieuw.",
+	"auth.tailscaleMissing": "Tailscale heeft geen gebruiker voor dit apparaat geïdentificeerd. Meld je in plaats daarvan aan met e-mail.",
+	"auth.tailscaleUnmatched": "Deze Tailscale-identiteit komt niet overeen met een actief account. Meld je in plaats daarvan aan met e-mail.",
 	"auth.codeMismatch": "Die code komt niet overeen",
 	"auth.mfaTitle": "Tweestapsverificatie",
 	"auth.mfaDescription": "Voer de code van 6 cijfers uit je authenticatie-app in, of een van je herstelcodes.",

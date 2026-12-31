@@ -833,6 +833,8 @@
 	"auth.loginFailed": "Shiga ya gaza",
 	"auth.loginTimeout": "Lokacin shiga ya ƙare. Don Allah a sake gwadawa.",
 	"auth.loginUnreachable": "Ba a iya isa ga sabis ɗin shiga ba. Don Allah a sake gwadawa.",
+	"auth.tailscaleMissing": "Tailscale bai gano mai amfani don wannan na'ura ba. Sai ka shiga da imel.",
+	"auth.tailscaleUnmatched": "Wannan shaidar Tailscale ba ta dace da wani asusun da ke aiki ba. Sai ka shiga da imel.",
 	"auth.codeMismatch": "Wannan lamba ba ta daidaita ba",
 	"auth.mfaTitle": "Tabbatarwa mataki biyu",
 	"auth.mfaDescription": "Shigar da lambar lambobi 6 daga manhajar tabbatarwarka, ko ɗaya daga lambobin dawo da asusunka.",

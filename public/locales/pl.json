@@ -845,6 +845,8 @@
 	"auth.loginFailed": "Logowanie nie powiodło się",
 	"auth.loginTimeout": "Upłynął limit czasu logowania. Spróbuj ponownie.",
 	"auth.loginUnreachable": "Nie można połączyć się z usługą logowania. Spróbuj ponownie.",
+	"auth.tailscaleMissing": "Tailscale nie zidentyfikował użytkownika dla tego urządzenia. Zamiast tego zaloguj się przez e-mail.",
+	"auth.tailscaleUnmatched": "Ta tożsamość Tailscale nie pasuje do żadnego aktywnego konta. Zamiast tego zaloguj się przez e-mail.",
 	"auth.codeMismatch": "Ten kod nie pasuje",
 	"auth.mfaTitle": "Weryfikacja dwuetapowa",
 	"auth.mfaDescription": "Wpisz 6-cyfrowy kod z aplikacji uwierzytelniającej lub jeden z kodów odzyskiwania.",

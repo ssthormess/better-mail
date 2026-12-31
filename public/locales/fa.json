@@ -833,6 +833,8 @@
 	"auth.loginFailed": "ورود ناموفق بود",
 	"auth.loginTimeout": "زمان ورود به پایان رسید. دوباره تلاش کنید.",
 	"auth.loginUnreachable": "دسترسی به سرویس ورود ممکن نشد. دوباره تلاش کنید.",
+	"auth.tailscaleMissing": "Tailscale کاربری را برای این دستگاه شناسایی نکرد. به‌جای آن با ایمیل وارد شوید.",
+	"auth.tailscaleUnmatched": "این هویت Tailscale با هیچ حساب فعالی مطابقت ندارد. به‌جای آن با ایمیل وارد شوید.",
 	"auth.codeMismatch": "آن کد مطابقت نداشت",
 	"auth.mfaTitle": "احراز هویت دومرحله‌ای",
 	"auth.mfaDescription": "کد ۶ رقمی برنامه احراز هویت یا یکی از کدهای بازیابی خود را وارد کنید.",

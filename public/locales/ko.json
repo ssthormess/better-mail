@@ -833,6 +833,8 @@
 	"auth.loginFailed": "로그인 실패",
 	"auth.loginTimeout": "로그인 시간이 초과되었습니다. 다시 시도해 주세요.",
 	"auth.loginUnreachable": "로그인 서비스에 연결할 수 없습니다. 다시 시도해 주세요.",
+	"auth.tailscaleMissing": "Tailscale이 이 기기의 사용자를 식별하지 못했습니다. 대신 이메일로 로그인하세요.",
+	"auth.tailscaleUnmatched": "이 Tailscale ID는 활성 계정과 일치하지 않습니다. 대신 이메일로 로그인하세요.",
 	"auth.codeMismatch": "코드가 일치하지 않습니다",
 	"auth.mfaTitle": "2단계 인증",
 	"auth.mfaDescription": "인증 앱의 6자리 코드 또는 복구 코드 중 하나를 입력하세요.",

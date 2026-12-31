@@ -839,6 +839,8 @@
 	"auth.loginFailed": "Falha no login",
 	"auth.loginTimeout": "O login expirou. Tente novamente.",
 	"auth.loginUnreachable": "Não foi possível acessar o serviço de login. Tente novamente.",
+	"auth.tailscaleMissing": "O Tailscale não identificou um usuário neste dispositivo. Faça login com e-mail.",
+	"auth.tailscaleUnmatched": "Esta identidade do Tailscale não corresponde a nenhuma conta ativa. Faça login com e-mail.",
 	"auth.codeMismatch": "Esse código não confere",
 	"auth.mfaTitle": "Autenticação de dois fatores",
 	"auth.mfaDescription": "Digite o código de 6 dígitos do seu aplicativo autenticador ou um dos seus códigos de recuperação.",

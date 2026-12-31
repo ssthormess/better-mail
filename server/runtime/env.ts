@@ -78,6 +78,8 @@ export function createNodeRuntime(): NodeRuntime {
 		// Marks the runtime for the few places that must behave differently.
 		MAILFLARE_RUNTIME: "node",
 		APP_URL: optional("APP_URL")?.replace(/\/$/, ""),
+		TAILSCALE_AUTH: optional("TAILSCALE_AUTH"),
+		TAILSCALE_AUTH_HOST: optional("TAILSCALE_AUTH_HOST"),
 		INBOUND_WEBHOOK_SECRET: optional("INBOUND_WEBHOOK_SECRET"),
 		VAPID_PUBLIC_KEY: optional("VAPID_PUBLIC_KEY"),
 		VAPID_PRIVATE_KEY: optional("VAPID_PRIVATE_KEY"),

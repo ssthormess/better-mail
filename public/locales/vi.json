@@ -827,6 +827,8 @@
 	"auth.loginFailed": "Đăng nhập thất bại",
 	"auth.loginTimeout": "Đăng nhập hết thời gian. Vui lòng thử lại.",
 	"auth.loginUnreachable": "Không thể kết nối dịch vụ đăng nhập. Vui lòng thử lại.",
+	"auth.tailscaleMissing": "Tailscale không xác định được người dùng cho thiết bị này. Hãy đăng nhập bằng email thay vào đó.",
+	"auth.tailscaleUnmatched": "Danh tính Tailscale này không khớp với tài khoản đang hoạt động nào. Hãy đăng nhập bằng email thay vào đó.",
 	"auth.codeMismatch": "Mã không khớp",
 	"auth.mfaTitle": "Xác thực hai yếu tố",
 	"auth.mfaDescription": "Nhập mã 6 chữ số từ ứng dụng xác thực của bạn, hoặc một trong các mã khôi phục.",

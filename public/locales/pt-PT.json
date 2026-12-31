@@ -839,6 +839,8 @@
 	"auth.loginFailed": "Falha no início de sessão",
 	"auth.loginTimeout": "O início de sessão expirou. Tente novamente.",
 	"auth.loginUnreachable": "Não foi possível aceder o serviço de início de sessão. Tente novamente.",
+	"auth.tailscaleMissing": "O Tailscale não identificou um utilizador para este dispositivo. Inicie sessão com e-mail.",
+	"auth.tailscaleUnmatched": "Esta identidade do Tailscale não corresponde a nenhuma conta ativa. Inicie sessão com e-mail.",
 	"auth.codeMismatch": "Esse código não confere",
 	"auth.mfaTitle": "Autenticação de dois fatores",
 	"auth.mfaDescription": "Introduza o código de 6 dígitos da sua aplicação de autenticação ou um dos seus códigos de recuperação.",

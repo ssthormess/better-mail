@@ -11,15 +11,24 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { TurnstileField } from "@/components/auth/turnstile";
 import { submitLogin, submitMfaCode } from "./utils";
+import type { TranslationKey } from "@/lib/i18n/types";
 
-export function LoginClient({ adding = false }: { adding?: boolean }) {
+export function LoginClient({
+  adding = false,
+  initialErrorKey,
+  initialChallengeToken,
+}: {
+  adding?: boolean;
+  initialErrorKey?: TranslationKey;
+  initialChallengeToken?: string;
+}) {
   const { t } = useLanguage();
   const router = useRouter();
-  const [error, setError] = useState<string | null>(null);
+  const [error, setError] = useState<string | null>(() => initialErrorKey ? t(initialErrorKey) : null);
   const [loading, setLoading] = useState(false);
   const [turnstileReset, setTurnstileReset] = useState(0);
   // Set once the password is accepted for an account with a second factor.
-  const [challengeToken, setChallengeToken] = useState<string | null>(null);
+  const [challengeToken, setChallengeToken] = useState<string | null>(initialChallengeToken ?? null);
   const [code, setCode] = useState("");
 
   function finish(redirect?: string) {

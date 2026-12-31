@@ -827,6 +827,8 @@
 	"auth.loginFailed": "登录失败",
 	"auth.loginTimeout": "登录超时，请重试。",
 	"auth.loginUnreachable": "无法连接登录服务，请重试。",
+	"auth.tailscaleMissing": "Tailscale 未能识别此设备的用户。请改用电子邮件登录。",
+	"auth.tailscaleUnmatched": "此 Tailscale 身份与任何有效账号都不匹配。请改用电子邮件登录。",
 	"auth.codeMismatch": "验证码不匹配",
 	"auth.mfaTitle": "双重验证",
 	"auth.mfaDescription": "请输入验证器应用中的 6 位验证码，或输入一个恢复码。",

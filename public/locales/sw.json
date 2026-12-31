@@ -833,6 +833,8 @@
 	"auth.loginFailed": "Kuingia kumeshindwa",
 	"auth.loginTimeout": "Muda wa kuingia umeisha. Tafadhali jaribu tena.",
 	"auth.loginUnreachable": "Imeshindwa kufikia huduma ya kuingia. Tafadhali jaribu tena.",
+	"auth.tailscaleMissing": "Tailscale haikutambua mtumiaji wa kifaa hiki. Ingia kwa barua pepe badala yake.",
+	"auth.tailscaleUnmatched": "Utambulisho huu wa Tailscale haulingani na akaunti inayotumika. Ingia kwa barua pepe badala yake.",
 	"auth.codeMismatch": "Msimbo huo haukulingana",
 	"auth.mfaTitle": "Uthibitishaji wa hatua mbili",
 	"auth.mfaDescription": "Weka msimbo wa tarakimu 6 kutoka programu yako ya uthibitishaji, au mojawapo ya misimbo yako ya kurejesha.",

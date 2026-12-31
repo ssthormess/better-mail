@@ -36,6 +36,26 @@ public HTTPS URL of the installation. Keep the private key secret. Browsers
 require HTTPS for service workers and Web Push (localhost is the development
 exception). Users can then enable push under **Settings → Inbox → Notifications**.
 
+## Tailscale Serve sign-in
+
+When Tailscale Serve proxies HTTPS traffic to the container, it strips any
+caller-supplied `Tailscale-*` headers and asserts the visitor's identity in
+`Tailscale-User-Login`. Set `TAILSCALE_AUTH=1` to sign in an existing user
+whose Mailflare account email matches that login. Users are not provisioned
+automatically, tagged devices do not receive an identity header, and accounts
+with two-factor authentication still finish the normal TOTP challenge.
+
+Set `TAILSCALE_AUTH_HOST=mail.your-tailnet.ts.net` to the exact Serve
+hostname. Without it, any `.ts.net` hostname is accepted. Keep the container
+bound to localhost. Every non-Tailscale reverse proxy that can reach the app
+must strip these headers before proxying; in Caddy that is:
+
+```caddy
+reverse_proxy 127.0.0.1:3000 {
+	header_up -Tailscale-*
+}
+```
+
 ## Receiving mail
 
 Pick one; both can be on at once.
@@ -96,6 +116,8 @@ and the DNS page shows what to set by hand.
 | `DATABASE_URL` | unset | Use PostgreSQL, MySQL or libSQL instead of the SQLite file in `DATA_DIR`; see [Databases](databases.md). Migrations are applied on start. |
 | `DATABASE_DRIVER` | inferred | Only to override the driver inferred from `DATABASE_URL` |
 | `APP_URL` | request origin | Public URL behind a proxy |
+| `TAILSCALE_AUTH` | unset | `1` enables Tailscale Serve identity sign-in for existing users |
+| `TAILSCALE_AUTH_HOST` | any `.ts.net` host | Comma-separated exact hostnames allowed for Tailscale sign-in |
 | `SMTP_INBOUND_PORT` | `25` | Inbound SMTP; `0` disables |
 | `MAIL_HOSTNAME` | `mail.<domain>` | Host the MX record points at; SMTP banner |
 | `SMTP_MAX_SIZE` | 36 MiB | Largest raw inbound message; allows for encoding overhead on up to 25 MB of attachments. Oversized mail receives an SMTP rejection, which the sender's mail provider can report as a delivery failure. |

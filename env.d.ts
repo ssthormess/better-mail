@@ -78,6 +78,10 @@ interface CloudflareEnv {
 	CF_ACCOUNT_ID?: string;
 	/** Public origin of this install (https://mail.example.com) when it sits behind a proxy. */
 	APP_URL?: string;
+	/** "1" signs existing users in from Tailscale Serve's asserted identity headers. */
+	TAILSCALE_AUTH?: string;
+	/** Comma-separated exact hostnames allowed for Tailscale sign-in; unset accepts any .ts.net host. */
+	TAILSCALE_AUTH_HOST?: string;
 	/** VAPID public key (uncompressed P-256 point, URL-safe base64) for Web Push. */
 	VAPID_PUBLIC_KEY?: string;
 	/** VAPID private scalar (URL-safe base64). Keep this secret. */

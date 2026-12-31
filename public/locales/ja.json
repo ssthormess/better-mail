@@ -827,6 +827,8 @@
 	"auth.loginFailed": "ログインに失敗しました",
 	"auth.loginTimeout": "ログインがタイムアウトしました。もう一度お試しください。",
 	"auth.loginUnreachable": "ログインサービスに接続できません。もう一度お試しください。",
+	"auth.tailscaleMissing": "Tailscale はこのデバイスのユーザーを識別できませんでした。代わりにメールでサインインしてください。",
+	"auth.tailscaleUnmatched": "この Tailscale の ID は有効なアカウントと一致しません。代わりにメールでサインインしてください。",
 	"auth.codeMismatch": "コードが一致しませんでした",
 	"auth.mfaTitle": "2 要素認証",
 	"auth.mfaDescription": "認証アプリの 6 桁のコード、またはリカバリーコードを入力してください。",

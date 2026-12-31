@@ -833,6 +833,8 @@
 	"auth.loginFailed": "Anmeldung fehlgeschlagen",
 	"auth.loginTimeout": "Zeitüberschreitung bei der Anmeldung. Bitte versuchen Sie es erneut.",
 	"auth.loginUnreachable": "Der Anmeldedienst ist nicht erreichbar. Bitte versuchen Sie es erneut.",
+	"auth.tailscaleMissing": "Tailscale konnte für dieses Gerät keinen Benutzer identifizieren. Melden Sie sich stattdessen per E-Mail an.",
+	"auth.tailscaleUnmatched": "Diese Tailscale-Identität stimmt mit keinem aktiven Konto überein. Melden Sie sich stattdessen per E-Mail an.",
 	"auth.codeMismatch": "Dieser Code stimmt nicht überein",
 	"auth.mfaTitle": "Zwei-Faktor-Authentifizierung",
 	"auth.mfaDescription": "Geben Sie den 6-stelligen Code aus Ihrer Authentifizierungs-App oder einen Ihrer Wiederherstellungscodes ein.",

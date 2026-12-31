@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { cookies, headers } from "next/headers";
+import { redirect } from "next/navigation";
 import { heroMessages, sidebarItems } from "./utils";
 import { Inbox, Mail, Search, ShieldCheck } from "@/components/icons";
 import { getServerTranslator } from "@/lib/i18n/server";
@@ -8,6 +10,9 @@ import { getHomeBranding } from "./home-server-utils";
 import { HomeAuthProvider } from "./home-auth";
 import { HomeHeaderActions } from "./home-header-actions";
 import { HomeHeroActions } from "./home-hero-actions";
+import { getEnv } from "@/lib/cloudflare";
+import { getUserFromSession, SESSION_COOKIE } from "@/lib/auth/session";
+import { shouldUseTailscaleAuth } from "@/lib/auth/tailscale";
 
 export const dynamic = "force-dynamic";
 
@@ -20,6 +25,13 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function HomePage() {
+  const env = getEnv();
+  const jar = await cookies();
+  const user = await getUserFromSession(env, jar.get(SESSION_COOKIE)?.value);
+  if ((!user || user.disabled || user.deletedAt) && shouldUseTailscaleAuth(env, await headers())) {
+    redirect("/api/auth/tailscale");
+  }
+
   const branding = await getHomeBranding();
   const t = await getServerTranslator();
 

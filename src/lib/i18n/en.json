@@ -850,6 +850,8 @@
 	"auth.loginFailed": "Login failed",
 	"auth.loginTimeout": "Login timed out. Please try again.",
 	"auth.loginUnreachable": "Unable to reach the login service. Please try again.",
+	"auth.tailscaleMissing": "Tailscale did not identify a user for this device. Sign in with email instead.",
+	"auth.tailscaleUnmatched": "This Tailscale identity does not match an active account. Sign in with email instead.",
 	"auth.codeMismatch": "That code did not match",
 	"auth.mfaTitle": "Two-factor authentication",
 	"auth.mfaDescription": "Enter the 6-digit code from your authenticator app, or one of your recovery codes.",

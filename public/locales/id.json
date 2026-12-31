@@ -827,6 +827,8 @@
 	"auth.loginFailed": "Gagal masuk",
 	"auth.loginTimeout": "Waktu masuk habis. Silakan coba lagi.",
 	"auth.loginUnreachable": "Tidak dapat menjangkau layanan masuk. Silakan coba lagi.",
+	"auth.tailscaleMissing": "Tailscale tidak mengidentifikasi pengguna untuk perangkat ini. Masuk dengan email sebagai gantinya.",
+	"auth.tailscaleUnmatched": "Identitas Tailscale ini tidak cocok dengan akun aktif mana pun. Masuk dengan email sebagai gantinya.",
 	"auth.codeMismatch": "Kode tidak cocok",
 	"auth.mfaTitle": "Autentikasi dua faktor",
 	"auth.mfaDescription": "Masukkan kode 6 digit dari aplikasi autentikator Anda, atau salah satu kode pemulihan Anda.",

@@ -826,6 +826,8 @@
 	"auth.loginFailed": "Giriş başarısız oldu",
 	"auth.loginTimeout": "Giriş zaman aşımına uğradı. Lütfen tekrar deneyin.",
 	"auth.loginUnreachable": "Giriş hizmetine ulaşılamıyor. Lütfen tekrar deneyin.",
+	"auth.tailscaleMissing": "Tailscale bu cihaz için bir kullanıcı tanımlayamadı. Bunun yerine e-postayla oturum açın.",
+	"auth.tailscaleUnmatched": "Bu Tailscale kimliği etkin bir hesapla eşleşmiyor. Bunun yerine e-postayla oturum açın.",
 	"auth.codeMismatch": "Bu kod eşleşmedi",
 	"auth.mfaTitle": "İki adımlı doğrulama",
 	"auth.mfaDescription": "Kimlik doğrulayıcı uygulamanızdaki 6 haneli kodu veya kurtarma kodlarınızdan birini girin.",

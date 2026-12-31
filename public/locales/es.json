@@ -839,6 +839,8 @@
 	"auth.loginFailed": "Error al iniciar sesión",
 	"auth.loginTimeout": "Se agotó el tiempo de inicio de sesión. Inténtalo de nuevo.",
 	"auth.loginUnreachable": "No se pudo acceder al servicio de inicio de sesión. Inténtalo de nuevo.",
+	"auth.tailscaleMissing": "Tailscale no identificó a ningún usuario para este dispositivo. Inicia sesión con tu correo electrónico en su lugar.",
+	"auth.tailscaleUnmatched": "Esta identidad de Tailscale no coincide con ninguna cuenta activa. Inicia sesión con tu correo electrónico en su lugar.",
 	"auth.codeMismatch": "Ese código no coincide",
 	"auth.mfaTitle": "Verificación en dos pasos",
 	"auth.mfaDescription": "Escribe el código de 6 dígitos de tu aplicación de autenticación o uno de tus códigos de recuperación.",

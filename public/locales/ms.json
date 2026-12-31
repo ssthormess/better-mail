@@ -833,6 +833,8 @@
 	"auth.loginFailed": "Log masuk gagal",
 	"auth.loginTimeout": "Log masuk tamat masa. Sila cuba lagi.",
 	"auth.loginUnreachable": "Tidak dapat menghubungi perkhidmatan log masuk. Sila cuba lagi.",
+	"auth.tailscaleMissing": "Tailscale tidak mengenal pasti pengguna untuk peranti ini. Log masuk dengan e-mel sebaliknya.",
+	"auth.tailscaleUnmatched": "Identiti Tailscale ini tidak sepadan dengan mana-mana akaun aktif. Log masuk dengan e-mel sebaliknya.",
 	"auth.codeMismatch": "Kod itu tidak sepadan",
 	"auth.mfaTitle": "Pengesahan dua faktor",
 	"auth.mfaDescription": "Masukkan kod 6 digit daripada apl pengesah anda, atau salah satu kod pemulihan anda.",

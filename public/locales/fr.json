@@ -839,6 +839,8 @@
 	"auth.loginFailed": "Échec de la connexion",
 	"auth.loginTimeout": "La connexion a expiré. Veuillez réessayer.",
 	"auth.loginUnreachable": "Impossible de joindre le service de connexion. Veuillez réessayer.",
+	"auth.tailscaleMissing": "Tailscale n'a identifié aucun utilisateur pour cet appareil. Connectez-vous plutôt par e-mail.",
+	"auth.tailscaleUnmatched": "Cette identité Tailscale ne correspond à aucun compte actif. Connectez-vous plutôt par e-mail.",
 	"auth.codeMismatch": "Ce code ne correspond pas",
 	"auth.mfaTitle": "Authentification à deux facteurs",
 	"auth.mfaDescription": "Saisissez le code à 6 chiffres de votre application d'authentification, ou l'un de vos codes de récupération.",
